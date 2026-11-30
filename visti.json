@@ -447,6 +447,23 @@
    "sede": "Spezzone orario",
    "url": "https://www.mim.gov.it/web/cagliari/-/interpello-per-la-supplenza-classe-di-concorso-a051-scienze-tecnologie-e-tecniche-agrarie-iis-einaudi-senorbi-corso-serale-isili-corso-serale-senorbi"
   },
+  "547e44a7b3": {
+   "canale": "email",
+   "classe": "A021",
+   "creato": "2026-11-30T14:27:17",
+   "destinatario": "cais032008@istruzione.it",
+   "durata": "fino al 08.06.2027",
+   "ore": "",
+   "richiede": [
+    "curriculum",
+    "documento d'identità",
+    "modulo allegato"
+   ],
+   "scadenza": "2026-12-04T08:00:00",
+   "scuola": "Istituto",
+   "sede": "Cattedra intera 18 ore Fino al 08.06.2027 I.I.S.”Zappa Pitagora“ Isili",
+   "url": "https://www.mim.gov.it/web/cagliari/-/interpello-nazionale-per-il-conferimento-di-supplenze-per-l-insegnamento-di-geografia-classe-di-concorso-a021-a-s-2026-2027-istituto-di-istruzione-sup"
+  },
   "59f24cf288": {
    "canale": "email",
    "classe": "BB02",
@@ -984,7 +1001,7 @@
  "stato": {
   "fallimenti": 0,
   "silenzio_segnalato": "2026-09-16",
-  "ultimo_giro": "2026-11-30T14:22:12",
+  "ultimo_giro": "2026-11-30T14:27:17",
   "ultimo_nuovo": "2026-11-30",
   "update_offset": 406093743
  },
@@ -1452,6 +1469,14 @@
    "scadenza": "",
    "titolo": "Interpello nazionale per il conferimento di supplenze per l’insegnamento di Conversazione in lingua straniera ( Tedesco ) – classe di concorso BD02 – a.s. 2026/2027 – I.I.S. ZAPPA PITAGORA DI ISILI",
    "visto_il": "2026-09-29T11:59:56"
+  },
+  "https://www.mim.gov.it/web/cagliari/-/interpello-nazionale-per-il-conferimento-di-supplenze-per-l-insegnamento-di-geografia-classe-di-concorso-a021-a-s-2026-2027-istituto-di-istruzione-sup": {
+   "classe": "",
+   "esito": "errore",
+   "pubblicato": "2026-11-30",
+   "scadenza": "",
+   "titolo": "INTERPELLO NAZIONALE per il conferimento di supplenze per l’insegnamento di Geografia – classe di concorso A021 - A.S. 2026/2027 Istituto di Istruzione Superiore “Zappa Pitagora” Isili",
+   "visto_il": "2026-11-30T14:27:17"
   },
   "https://www.mim.gov.it/web/cagliari/-/interpello-nazionale-per-il-conferimento-di-supplenze-per-l-insegnamento-di-lingue-e-culture-straniere-negli-istituti-di-istruzione-di-ii-grado-france": {
    "classe": "",
