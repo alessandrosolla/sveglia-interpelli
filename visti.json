@@ -752,6 +752,23 @@
    "sede": "DISTRETTO 11 CPIA N. 1 CAGLIARI (CACT708004)",
    "url": "https://www.mim.gov.it/web/cagliari/-/interpello-per-supplenza-su-cdc-am2b-lingue-e-culture-straniere-nell-istru-zione-secondaria-di-i-grado-inglese-corsi-per-adulti-a-s-2026-27-distretto-"
   },
+  "d0ba5c24d5": {
+   "canale": "email",
+   "classe": "",
+   "creato": "2026-11-30T15:27:59",
+   "destinatario": "cais02900c@istruzione.it",
+   "durata": "dal 01/12/2026 al 18/12/2026",
+   "ore": "18 ore settimanali",
+   "richiede": [
+    "curriculum",
+    "documento d'identità",
+    "modulo allegato"
+   ],
+   "scadenza": "",
+   "scuola": "ISTITUTO D’ISTRUZIONE SUPERIORE",
+   "sede": "",
+   "url": "https://www.mim.gov.it/web/cagliari/-/interpello-per-supplenza-dal-01-12-2026-al-18-12-2026-n-18-ore-settimanali-di-lezione-classe-di-concorso-as2a-lingua-e-cultura-straniera-francese-a-s-"
+  },
   "d1e9b76ca3": {
    "canale": "portale Argo",
    "classe": "",
@@ -1001,7 +1018,7 @@
  "stato": {
   "fallimenti": 0,
   "silenzio_segnalato": "2026-09-16",
-  "ultimo_giro": "2026-11-30T15:22:54",
+  "ultimo_giro": "2026-11-30T15:27:59",
   "ultimo_nuovo": "2026-11-30",
   "update_offset": 406093743
  },
@@ -1901,6 +1918,14 @@
    "scadenza": "",
    "titolo": "INTERPELLO per supplenza classe di concorso AS2B – LINGUA E CULTURA STRANIERA (INGLESE) A.S. 2026/2027 - ISTITUTO DI ISTRUZIONE SUPERIORE “Buonarroti – Volta” GUSPINI",
    "visto_il": "2026-11-04T08:33:29"
+  },
+  "https://www.mim.gov.it/web/cagliari/-/interpello-per-supplenza-dal-01-12-2026-al-18-12-2026-n-18-ore-settimanali-di-lezione-classe-di-concorso-as2a-lingua-e-cultura-straniera-francese-a-s-": {
+   "classe": "",
+   "esito": "errore",
+   "pubblicato": "2026-11-30",
+   "scadenza": "",
+   "titolo": "Interpello per supplenza dal 01/12/2026 al 18/12/2026, n. 18 ore settimanali di lezione classe di concorso AS2A – LINGUA E CULTURA STRANIERA (FRANCESE) A.S. 2026/2027 – “Sergio Atzeni” - CAPOTERRA",
+   "visto_il": "2026-11-30T15:27:59"
   },
   "https://www.mim.gov.it/web/cagliari/-/interpello-per-supplenza-dal-13-10-2026-al-29-01-2027-n-6-ore-settimanali-di-lezione-classe-di-concorso-as2a-lingua-e-cultura-straniera-francese-a-s-2": {
    "classe": "",
