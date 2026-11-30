@@ -312,6 +312,19 @@
    "sede": "Liceo Classico Dettori di Cagliari",
    "url": "https://www.mim.gov.it/web/cagliari/-/interpello-per-la-supplenza-classe-di-concorso-a013-discipline-letterarie-latino-e-greco-l-c-g-m-dettori-cagliari-1"
   },
+  "3201741dc1": {
+   "canale": "email",
+   "classe": "EEEE",
+   "creato": "2026-11-30T12:25:35",
+   "destinatario": "caic882005@istruzione.it",
+   "durata": "",
+   "ore": "",
+   "richiede": [],
+   "scadenza": "",
+   "scuola": "ISTITUTO COMPRENSIVO STATALE N° 1-2",
+   "sede": "",
+   "url": "https://www.mim.gov.it/web/cagliari/-/interpello-regionale-per-la-selezione-di-docenti-supplenti-scuola-i-n-f-a-n-z-i-a-primaria-posto-sostegno-a-s-2026-27"
+  },
   "3655da55f2": {
    "canale": "email",
    "classe": "",
@@ -971,8 +984,8 @@
  "stato": {
   "fallimenti": 0,
   "silenzio_segnalato": "2026-09-16",
-  "ultimo_giro": "2026-11-30T12:20:30",
-  "ultimo_nuovo": "2026-11-24",
+  "ultimo_giro": "2026-11-30T12:25:37",
+  "ultimo_nuovo": "2026-11-30",
   "update_offset": 406093743
  },
  "visti": {
@@ -2095,6 +2108,14 @@
    "scadenza": "",
    "titolo": "Interpello regionale per il conferimento di una supplenza per la classe di concorso AA22 – Francese A.S. 2026/2027 Sec. I gra-do – ICS “F. MELONI” DOMUSNOVAS",
    "visto_il": "2026-10-21T09:10:20"
+  },
+  "https://www.mim.gov.it/web/cagliari/-/interpello-regionale-per-la-selezione-di-docenti-supplenti-scuola-i-n-f-a-n-z-i-a-primaria-posto-sostegno-a-s-2026-27": {
+   "classe": "EEEE",
+   "esito": "notificato",
+   "pubblicato": "2026-11-30",
+   "scadenza": "",
+   "titolo": "INTERPELLO REGIONALE PER LA SELEZIONE DI DOCENTI/SUPPLENTI SCUOLA I N F A N Z I A PRIMARIA, POSTO SOSTEGNO A.S. 2026/27",
+   "visto_il": "2026-11-30T12:25:37"
   },
   "https://www.mim.gov.it/web/cagliari/-/interpello-regionale-per-la-selezione-di-n-1-docente-progetto-progressi-linea-recuperiamo-posto-lingua-inglese-a-s-2026-2027-istituto-comprensivo-stat": {
    "classe": "",
