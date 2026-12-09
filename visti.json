@@ -1034,8 +1034,8 @@
  "stato": {
   "fallimenti": 0,
   "silenzio_segnalato": "2026-11-30",
-  "ultimo_giro": "2026-12-09T14:36:47",
-  "ultimo_nuovo": "2026-12-07",
+  "ultimo_giro": "2026-12-09T14:41:56",
+  "ultimo_nuovo": "2026-12-09",
   "update_offset": 406093743
  },
  "visti": {
@@ -1166,6 +1166,14 @@
    "scadenza": "",
    "titolo": "Avviso di interpello per il conferimento di una supplenza breve - Classe di Concorso AS2A-Lingua e cultura FRANCESE – ELEONORA D’ARBOREA CAGLIARI",
    "visto_il": "2026-10-27T17:01:12"
+  },
+  "https://www.mim.gov.it/web/cagliari/-/avviso-di-interpello-per-il-conferimento-di-una-supplenza-breve-n-16-ore-sett-li-classe-di-concorso-as2a-lingua-e-cultura-straniera-francese-a-s-2026-": {
+   "classe": "",
+   "esito": "senza_pdf",
+   "pubblicato": "2026-12-09",
+   "scadenza": "",
+   "titolo": "Avviso di interpello per il conferimento di una supplenza breve n. 16 ore sett.li - Classe di Concorso AS2A – LINGUA E CULTURA STRANIERA (FRANCESE) A.S. 2026/2027 – “Eleonora D’Arborea” - CAGLIARI",
+   "visto_il": "2026-12-09T14:41:51"
   },
   "https://www.mim.gov.it/web/cagliari/-/avviso-di-interpello-per-la-selezione-di-n-1-spezzone-di-10-ore-fino-al-termine-delle-attivita-didattiche-per-la-classe-di-concorso-eeil-lingua-ingles": {
    "classe": "",
