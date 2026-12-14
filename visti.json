@@ -947,6 +947,22 @@
    "sede": "SEDE CARCERARIA-CASA CIRCONDARILAE “E.SCALAS” UTA",
    "url": "https://www.mim.gov.it/web/cagliari/-/interpello-per-supplenza-sino-al-termine-delle-attivita-didattiche-su-classe-di-concorso-as2a-iss-azuni-7-ore-presso-la-sede-carceraria-di-uta"
   },
+  "eb8c78ade0": {
+   "canale": "email",
+   "classe": "",
+   "creato": "2026-12-14T14:20:07",
+   "destinatario": "cari02000l@istruzione.it",
+   "durata": "dal 18/12/2026 al 30/06/2027",
+   "ore": "",
+   "richiede": [
+    "modulo allegato",
+    "codice fiscale"
+   ],
+   "scadenza": "2026-12-15T11:00:00",
+   "scuola": "Istituto effettuati ai sensi della normativa non",
+   "sede": "IPIA “G.Ferraris” di Iglesias Via Canepa, snc",
+   "url": "https://www.mim.gov.it/web/cagliari/-/urgente-1-interpello-per-supplenza-su-classe-di-concorso-as2a-lingue-e-culture-straniere-negli-istituti-di-istruzione-di-ii-grado-francese-i-p-i-a-g-f"
+  },
   "f07dfac000": {
    "canale": "email",
    "classe": "A041",
@@ -1034,8 +1050,8 @@
  "stato": {
   "fallimenti": 0,
   "silenzio_segnalato": "2026-11-30",
-  "ultimo_giro": "2026-12-14T14:15:01",
-  "ultimo_nuovo": "2026-12-10",
+  "ultimo_giro": "2026-12-14T14:20:10",
+  "ultimo_nuovo": "2026-12-14",
   "update_offset": 406093743
  },
  "visti": {
@@ -2334,6 +2350,14 @@
    "scadenza": "",
    "titolo": "Termini e modalità di presentazione delle domande di partecipazione agli esami di maturità per l’a. s. 2026/27 da parte di candidati interni ed esterni",
    "visto_il": "2026-11-10T13:05:17"
+  },
+  "https://www.mim.gov.it/web/cagliari/-/urgente-1-interpello-per-supplenza-su-classe-di-concorso-as2a-lingue-e-culture-straniere-negli-istituti-di-istruzione-di-ii-grado-francese-i-p-i-a-g-f": {
+   "classe": "",
+   "esito": "errore",
+   "pubblicato": "2026-12-14",
+   "scadenza": "",
+   "titolo": "URGENTE - 1°Interpello per supplenza su classe di concorso AS2A - LINGUE E CULTURE STRANIERE NEGLI ISTITUTI DI ISTRUZIONE DI II GRADO (FRANCESE) - I.P.I.A. “G. FERRARIS” - IGLESIAS",
+   "visto_il": "2026-12-14T14:20:07"
   },
   "https://www.mim.gov.it/web/cagliari/-/urgente-trasmissione-avviso-di-interpello-per-classe-di-concorso-am12-ex-a022-scadenza-supplenza-29-05-2026-oric81400e": {
    "classe": "",
