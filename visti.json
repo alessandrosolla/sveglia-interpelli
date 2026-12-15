@@ -1050,8 +1050,8 @@
  "stato": {
   "fallimenti": 0,
   "silenzio_segnalato": "2026-11-30",
-  "ultimo_giro": "2026-12-15T11:18:29",
-  "ultimo_nuovo": "2026-12-14",
+  "ultimo_giro": "2026-12-15T11:23:36",
+  "ultimo_nuovo": "2026-12-15",
   "update_offset": 406093743
  },
  "visti": {
@@ -1790,6 +1790,14 @@
    "scadenza": "",
    "titolo": "Interpello per la supplenza classe di concorso – ADSS SOSTEGNO PSICOFISICO SCUOLE SE-CONDARIE II GRADO – I.I.S. Giorgio Asproni – Enrico Fermi Iglesias",
    "visto_il": "2026-11-09T13:23:52"
+  },
+  "https://www.mim.gov.it/web/cagliari/-/interpello-per-la-supplenza-classe-di-concorso-adss-sostegno-scuole-secondarie-ii-grado-iis-einaudi-muravera": {
+   "classe": "ADSS",
+   "esito": "scaduto",
+   "pubblicato": "2026-12-15",
+   "scadenza": "2026-11-02 12:00:00",
+   "titolo": "Interpello per la supplenza classe di concorso – ADSS sostegno scuole secondarie II grado – IIS EINAUDI MURAVERA",
+   "visto_il": "2026-12-15T11:23:36"
   },
   "https://www.mim.gov.it/web/cagliari/-/interpello-per-n-1-posto-classe-di-concorso-adee-posto-sostegno-scuola-primaria-ic-villasor": {
    "classe": "",
