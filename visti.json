@@ -1048,9 +1048,9 @@
   }
  },
  "stato": {
-  "fallimenti": 136,
+  "fallimenti": 0,
   "silenzio_segnalato": "2026-12-15",
-  "ultimo_giro": "2026-12-26T18:22:40",
+  "ultimo_giro": "2026-12-27T05:56:15",
   "ultimo_nuovo": "2026-12-15",
   "update_offset": 406093743
  },
